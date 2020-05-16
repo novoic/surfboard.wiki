@@ -1,5 +1,15 @@
-Welcome to the Surfboard wiki! 
+# Surfboard wiki
 
-Here you can find more information about using and contributing to the Surfboard project.
+Welcome to the Surfboard wiki! Here you can find more information about using and contributing to the Surfboard project.
 
-If you have any questions about using, licensing or contributing to this project, please contact opensource@novoic.com.
+**Interested in contributing?** 
+
+See the [Contributor License Agreement page](https://github.com/novoic/surfboard/wiki/Contributor-License-Agreement).
+
+**Interested in learning more about our license or purchasing a commercial license?**
+
+See the [Dual License page](https://github.com/novoic/surfboard/wiki/Dual-License).
+
+**Still have questions?**
+
+If you have any questions about using, licensing or contributing to this project (or anything else), please contact opensource@novoic.com.
